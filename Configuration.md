@@ -52,7 +52,7 @@ CoCoPyE uses a configuration file for some settings. A default file is created o
 
 Default configuration (including explanatory comments):
 
-```toml
+```
 # These are paths to external dependencies. They are automatically set when running 'cocopye toolbox download-dependencies'.
 # You can change them to point to another location, for example if you have downloaded them manually.
 [external]
