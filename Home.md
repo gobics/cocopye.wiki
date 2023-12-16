@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This wiki is currently under construction. There are incomplete sections and some information may be outdated.
+
 - [[Quickstart]]
 - [[System requirements]]
 - [[Installation]]
