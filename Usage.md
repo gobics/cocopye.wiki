@@ -28,5 +28,5 @@ You can change the number of threads that CoCoPyE uses with `-t`.
 cocopye run -i <input folder> -o <outfile> -t <num_threads>
 ```
 
-> **Warning**
+> [!WARNING]
 > During development we have encountered a bug in UProC which leads to the number of threads provided as parameter being ignored. This bug occured on several, but not all systems. On affected systems UProC seems to use mostly either 8 or 16 threads, regardless of the parameter provided. Therefore we sadly cannot guarantee that this argument always gets respected.
