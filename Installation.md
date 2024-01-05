@@ -15,17 +15,18 @@ Continue with [[Preparation|Installation#Preparation]].
 
 ### Installation via pip
 
-While not strictly neccessary it is highly recommended to install CoCoPyE in some kind of virtual environment to avoid dependency conflicts.
-
-Create a virtual environment and activate it (optional, but recommended):
+Create a virtual environment and activate it:
 
 ```
 python -m venv .venv
 
 # Only use one of the following lines, depending on your operating system
 source .venv/bin/activate  # Linux/Mac
-.venv/Scripts/activate     # Windows
+.venv\Scripts\activate     # Windows
 ```
+
+> [!IMPORTANT]
+> It is highly recommended to install CoCoPyE in its own virtual environment to avoid dependency conflicts with other packages. If you decide to skip the previous step and encounter any errors during the installation or runtime of the tool, please test it in its own virtual environment before creating a bug report.
 
 Install CoCoPyE using pip:
 
@@ -55,15 +56,6 @@ python -m venv .venv
 # Only use one of the following lines, depending on your operating system
 source .venv/bin/activate  # Linux/Mac
 .venv/Scripts/activate     # Windows
-```
-
-If you want to use the webserver (if you don't want to or don't know what this means, just skip this step):
-
-```
-cd website
-npm install
-npm run build
-cd ..
 ```
 
 You can install CoCoPyE either as a pip package (similar to the pip installation method) or run the CLI Python file directly. For the former, run
