@@ -79,7 +79,7 @@ Continue with [[Preparation|Installation#Preparation]].
 
 ### Preparation
 
-CoCoPyE requires [UProC](https://github.com/gobics/uproc) for counting protein families. Furthermore both UProC and CoCoPyE need a database. You can download and install all these dependencies by executing `cocopye setup download-dependencies`. (If you have installed CoCoPyE via Conda then UProC was installed alongside and the command will only download the databases.) Alternatively, if you don't want to use the automatic downloader, you can specify the location of dependencies in the configuration file (the file will be created on first run; default location under Linux is `/home/<username>/.config/cocopye/cocopye.toml`).
+CoCoPyE requires [UProC](https://github.com/gobics/uproc) for counting protein families. Furthermore both UProC and CoCoPyE need a database. You can download and install all these dependencies by executing `cocopye setup download-dependencies`. If you intend to use CoCoPyE with the low-memory option `--pfam24`, you need to execute `cocopye --pfam24 setup download-dependencies` instead. (If you have installed CoCoPyE via Conda then UProC was installed alongside and the command will only download the databases.) Alternatively, if you don't want to use the automatic downloader, you can specify the location of dependencies in the configuration file (the file will be created on first run; default location under Linux is `/home/<username>/.config/cocopye/cocopye.toml`).
 
 > [!IMPORTANT]
 > **Note for MacOS users**  
