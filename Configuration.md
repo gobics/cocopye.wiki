@@ -21,9 +21,9 @@ These flags affect the whole application and have to be applied before the subco
 - `-t`/`--threads <num_threads>`: Maximal number of threads to use. Optional parameter. Default: `8`. Please note that there seems to be a bug in UProC which leads to the thread parameter being ignored on some systems. Therefore we cannot guarantee that UProC (und therefore CoCoPyE) will respect this parameter.
 - `-v`/`--verbosity`: Output verbosity. Optional parameter. Default: `standard`. See [[Output]] for more information.
 
-#### `cocopye toolbox`
+#### `cocopye setup`
 
-`cocopye toolbox` uses subcommands (or sub-subcommands, depending on the point of view) instead of arguments.
+`cocopye setup` uses subcommands (or sub-subcommands, depending on the point of view) instead of arguments.
 
 - `download-dependencies`: Download missing dependencies (UProC and databases). They will be saved to some standard location (`/home/<username>/.local/share/cocopye` on Linux). Usually you only need this once after you installed CoCoPyE.
 - `testrun`: Run CoCoPyE with some test data from the database. You can use this command to test whether your installation works as intended. The results won't be saved. 
