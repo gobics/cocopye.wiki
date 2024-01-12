@@ -10,7 +10,7 @@ cocopye run -i <input folder> -o <outfile>
 
 The input folder has to contain the sequence/MAG files that you want to process. The outfile can be an arbitrary filename and will be created by CoCoPyE.
 
-You can switch to Pfam version 24 by using the `--pfam24` flag. This might lead to slightly less reliable results, but reduces the RAM requirements to <16GB and can therefore improve the performance on systems with low memory.
+You can switch to Pfam version 24 by using the `--pfam24` flag. This might lead to slightly less reliable results, but reduces the RAM requirements to ~8GB and can therefore improve the performance on systems with low memory.
 
 ```
 cocopye --pfam24 run -i <input folder> -o <outfile>
