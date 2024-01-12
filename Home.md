@@ -12,7 +12,8 @@
 - [[Configuration]]
   - [[Command Line Arguments|Configuration#Command Line Arguments]]
   - [[Configuration file|Configuration#Configuration file]]
-- [[Advanced Topics]] ***TODO***
-  - [[Webserver|Advanced Topics#Webserver]]
-  - [[Database|Advanced Topics#Database]]
 - [[FAQ and Troubleshooting]]
+
+<!--- [[Advanced Topics]] ***TODO***
+  - [[Webserver|Advanced Topics#Webserver]]
+  - [[Database|Advanced Topics#Database]]-->
