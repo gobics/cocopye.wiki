@@ -3,7 +3,7 @@
 - **OS**: Windows, MacOS X (limited support), Linux
 - **Python**: 3.8 or newer
 - **RAM**: 32GB recommended
-  - You can use the `--pfam24` flag to reduce the RAM requirement to ~16GB
+  - You can use the `--pfam24` flag to reduce the RAM requirement to ~8GB
 - **Other software prerequisites**:
   - Installation on Linux via pip/from source: gcc, make
   - Installation on MacOS without conda: [UProC](https://github.com/gobics/uproc)
