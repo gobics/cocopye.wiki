@@ -9,3 +9,11 @@
 #### Additional notes
 
 - CoCoPyE has been developed on Linux with Python 3.11 and probably works best on this combination of OS and Python version. Nevertheless, we aim to support Windows, MacOS and Linux and Python 3.8+.
+
+#### Low-memory mode
+
+By default, CoCoPyE uses a database based on Pfam, version 28. You can, however, decide to use Pfam 24 instead. This might lead to slightly less reliable results, but reduces the required amount of memory to ~8GB. To use Pfam 24, you need to adjust some commands.
+
+- For the database download: `cocopye --pfam24 setup download-dependencies`
+- For the testrun: `cocopye --pfam24 setup testrun`
+- For a normal run: `cocopye --pfam24 run -i ... -o ... ...`
