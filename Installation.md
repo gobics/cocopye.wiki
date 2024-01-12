@@ -82,11 +82,14 @@ Continue with [[Preparation|Installation#Preparation]].
 
 ### Preparation
 
-CoCoPyE requires [UProC](https://github.com/gobics/uproc) for counting protein families. Furthermore both UProC and CoCoPyE need a database. You can download and install all these dependencies by executing `cocopye setup download-dependencies`. If you intend to use CoCoPyE with the low-memory option `--pfam24`, you need to execute `cocopye --pfam24 setup download-dependencies` instead. (If you have installed CoCoPyE via Conda then UProC was installed alongside and the command will only download the databases.) Alternatively, if you don't want to use the automatic downloader, you can specify the location of dependencies in the configuration file (the file will be created on first run; default location under Linux is `/home/<username>/.config/cocopye/cocopye.toml`).
+> [!NOTE]
+> CoCoPyE has a low-memory option which is recommended for systems with 16GB or less RAM. See [[System requirements|System requirements#Low-memory mode]] for more information.
+
+CoCoPyE requires [UProC](https://github.com/gobics/uproc) for counting protein families. Furthermore both UProC and CoCoPyE need a database. You can download and install all these dependencies by executing `cocopye setup download-dependencies`. (If you have installed CoCoPyE via Conda then UProC was installed alongside and the command will only download the databases.) Alternatively, if you don't want to use the automatic downloader, you can specify the location of dependencies in the configuration file (the file will be created on first run; default location under Linux is `/home/<username>/.config/cocopye/cocopye.toml`).
 
 > [!IMPORTANT]
-> **Note for MacOS users**  
+> **Note for MacOS users**
 >  
-> Currently CoCoPyE cannot automatically install UProC on MacOS when using `cocopye setup download-dependencies`. If you are using an x86 CPU we recommend to use the Conda installation method to mitigate this problem (Conda will install UProC alongside CoCoPyE). However, at the moment we don't offer a conda package for ARM architecture. If you are using OS X with M1 CPU then there is no other way than installing UProC by yourself and specifying the path to the binaries in the configuration file. We will try to offer an OS X ARM package in the future.
+> Currently CoCoPyE cannot automatically install UProC on MacOS when using `cocopye setup download-dependencies`. If you are using an x86 CPU we recommend to use the Conda installation method to mitigate this problem (Conda will install UProC alongside CoCoPyE). However, at the moment we don't offer a conda package for ARM architecture. If you are using OS X with ARM CPU then there is no other way than installing UProC by yourself and specifying the path to the binaries in the configuration file. See [[here|System requirements#Installing UProC on MacOS]] for a guide on how to get UProC running on MacOS.
 
 Once finished you can start a testrun with `cocopye setup testrun`. If this doesn't produce any errors you should be ready to use CoCoPyE. See [[Usage]] for further instructions.
