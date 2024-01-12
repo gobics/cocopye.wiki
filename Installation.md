@@ -5,7 +5,7 @@ There are several ways to install CoCoPyE. The easiest and recommended way is th
 You need to have conda (or some compatible package manager like mamba) installed. See [here](https://conda.io/projects/conda/en/latest/user-guide/install/index.html#regular-installation) for conda installation instructions.
 
 > [!Important]
-> Please note that the Conda installation currently does not work for MacOS with ARM CPU. If you're running such a system (or do not want to use Conda for installation) you can instead follow the steps on the [[Installation]] wiki page.
+> Please note that the Conda installation currently does not work for MacOS with ARM CPU.
 
 CoCoPyE is available on the conda-forge channel. Create a new environment, install the application and activate the created environment with
 
