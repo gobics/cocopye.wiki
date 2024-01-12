@@ -16,6 +16,10 @@ By default, CoCoPyE uses a database based on Pfam, version 28. You can, however,
 - For the testrun: `cocopye --pfam24 setup testrun`
 - For a normal run: `cocopye --pfam24 run -i ... -o ... ...`
 
+#### Installing UProC on MacOS
+
+TODO
+
 #### Additional notes
 
 - CoCoPyE has been developed on Linux with Python 3.11 and probably works best on this combination of OS and Python version. Nevertheless, we aim to support Windows, MacOS and Linux and Python 3.8+.
