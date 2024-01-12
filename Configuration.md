@@ -17,7 +17,7 @@ These flags affect the whole application and have to be applied before the subco
 
 - `-i`/`--infolder <some_path>`: Input folder containing sequences/metagenomic bins in FASTA format.
 - `-o`/`--outfile <file_name.csv>`: Name of the result file (which will be created by CoCoPyE). See [[Output]] for information about the outfiles format.
-- `--file-extension <ext>`: File extension of the input FASTA files without the dot. All files in the input folder that don't have this extension will be ignored. Optional parameter. Default: `fna`.
+- `--file-extensions <ext>`: A comma-separated list of file extensions for the input FASTA files (without the leading dot). All files in the input folder that don't have one of these extensions will be ignored. Optional parameter. Default: `fasta,fna,fa`.
 - `-t`/`--threads <num_threads>`: Maximal number of threads to use. Optional parameter. Default: `8`. Please note that there seems to be a bug in UProC which leads to the thread parameter being ignored on some systems. Therefore we cannot guarantee that UProC (und therefore CoCoPyE) will respect this parameter.
 - `-v`/`--verbosity`: Output verbosity. Optional parameter. Default: `standard`. See [[Output]] for more information.
 
