@@ -18,7 +18,26 @@ By default, CoCoPyE uses a database based on Pfam, version 28. You can, however,
 
 #### Installing UProC on MacOS
 
-TODO
+You need to have homebrew installed.
+
+- Install [gcc via homebrew](https://formulae.brew.sh/formula/gcc): `brew install gcc`
+- Download the UProC source: `wget http://uproc.gobics.de/downloads/uproc/uproc-1.2.0.tar.gz`
+- Extract the source archive: `tar xvzf uproc-1.2.0.tar.gz`
+- Change the directory: `cd uproc-1.2.0`
+- Set the environment variable for the C compiler: `export CC=/opt/homebrew/Cellar/gcc/13.1.0/bin/gcc-13`
+  - Replace the gcc version in the path by the version you installed.
+- Build UProC: `./configure --enable-mmap` and then `make`
+
+You can check if the compilation has been successful by executing `.libs/uproc-import -V`. You should get an output similar to this one:
+
+```
+libuproc version 1.2.0
+zlib: 1.2.11
+OpenMP: 201511
+mmap: yes
+```
+
+If it works, you can then specify the path to the respective UProC-Binaries in the CoCoPyE configuration file. (The file location is printed at the start of the tool.)
 
 #### Additional notes
 
