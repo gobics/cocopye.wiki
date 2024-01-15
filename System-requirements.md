@@ -21,7 +21,7 @@ By default, CoCoPyE uses a database based on Pfam, version 28. You can, however,
 You need to have homebrew installed.
 
 - Install [gcc via homebrew](https://formulae.brew.sh/formula/gcc): `brew install gcc`
-- Download the UProC source: `wget http://uproc.gobics.de/downloads/uproc/uproc-1.2.0.tar.gz`
+- Download the UProC source: `curl -O http://uproc.gobics.de/downloads/uproc/uproc-1.2.0.tar.gz`
 - Extract the source archive: `tar xvzf uproc-1.2.0.tar.gz`
 - Change the directory: `cd uproc-1.2.0`
 - Set the environment variable for the C compiler: `export CC=/opt/homebrew/Cellar/gcc/13.1.0/bin/gcc-13`
