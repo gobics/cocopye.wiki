@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> This wiki is currently under construction. There are incomplete sections and some information may be outdated.
-
 - [[Quickstart]]
 - [[System requirements]]
 - [[Installation]]
@@ -14,6 +11,13 @@
   - [[Configuration file|Configuration#Configuration file]]
 - [[FAQ and Troubleshooting]]
 
-<!--- [[Advanced Topics]] ***TODO***
+<!---
+
+[!IMPORTANT]
+> This wiki is currently under construction. There are incomplete sections and some information may be outdated.
+
+[[Advanced Topics]] ***TODO***
   - [[Webserver|Advanced Topics#Webserver]]
-  - [[Database|Advanced Topics#Database]]-->
+  - [[Database|Advanced Topics#Database]]
+
+-->
