@@ -9,14 +9,16 @@ The following paragraphs describe the columns that are present in the outfile.
 - `bin`: Name of the input bin (filename excluding file extension)
 - `completeness`: Completeness value between 0 and 1
 - `contamination`: Contamination value between 0 and 1
-- `stage`: Value between 1 and 3; a higher value means that the result is more accurate. (CoCoPyE has three stages. A higher stage leads to a more accurate result, but not all input bins are suitable for all stages.)
+- `method`: Either `markers` or `markers + neural network`
 - `taxonomy`: Taxonomy estimate based on a consensus between the nearest neighbors
+- `taxonomy_level`: Rank of the taxonomy estimate
 - `notes`: Additional notes (currently this is always empty, but we might add some notes in the future)
 
 ### Extended output
 
 This extends the standard output by the following lines:
 
+- `stage`: Value between 1 and 3; a higher value means that the result is more accurate. (CoCoPyE has three stages. A higher stage leads to a more accurate result, but not all input bins are suitable for all stages.)
 - `num_markers`: Number of markers that were used for the estimate in stage 2. A higher value could indicate a more precise prediction (needs verification).
 - `coding_density`: Total Pfam count divided by the bin size (value between 0 and 1)
 - `knn_score`: Similarity to the nearest neighbors (value between 0 and 1)
@@ -25,6 +27,7 @@ This extends the standard output by the following lines:
 
 - `bin`: same as above
 - `stage`: same as above
+- `method`: same as above
 - `1_completeness_arc`: Stage 1 completeness estimate based on archea markers
 - `1_contamination_arc`: Stage 1 contamination estimate based on archea markers
 - `1_completeness_bac`: Stage 1 completeness estimate based on bacteria markers
@@ -37,4 +40,5 @@ This extends the standard output by the following lines:
 - `coding_density`: same as above
 - `knn_score`: same as above
 - `taxonomy`: same as above
+- `taxonomy_level`: same as above
 - `notes`: same as above
